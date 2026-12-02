@@ -38,6 +38,7 @@ export class textSelection{
     public start(): void {
     document.addEventListener("mouseup", this.handleMouseUp);
     }
+    
 
     public stop(): void {
     document.removeEventListener("mouseup", this.handleMouseUp);
